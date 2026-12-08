@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "request_id": "1e1b7f0b",
+  "project_folder": "Y1U0A6Y1 Nagaraj H R (Bisineer",
+  "sld_key": "__default__",
+  "timestamp": "2026-12-08T05:00:00Z",
+  "extracted_values": {
+    "per_inverter_data": {
+      "1": {
+        "ac_cable": {
+          "sqmm": 4,
+          "length_m": 43,
+          "runs": 4,
+          "cores": 1,
+          "type": "cu"
+        },
+        "acdb_mcb_a": 32,
+        "acdb_mcb_poles": 4,
+        "kwp": 9.92,
+        "strings": 2,
+        "modules": 8,
+        "dc_cable": {
+          "length_m": 23
+        }
+      }
+    },
+    "dc_system": {
+      "dc_isolator_a": 40,
+      "dc_isolator_poles": 4,
+      "dcdb_spd_voltage": "1000V DC"
+    },
+    "acdb": {
+      "spd_vac": "280V"
+    },
+    "earthing": {
+      "la_sqmm": 16,
+      "la_length_m": 30,
+      "dc_sqmm": 16,
+      "dc_length_m": 50,
+      "ac_sqmm": 16,
+      "ac_length_m": 30
+    },
+    "solar_meter": {
+      "mcb_a": 32
+    },
+    "sanctioned_load_kw": 10
+  }
+}
