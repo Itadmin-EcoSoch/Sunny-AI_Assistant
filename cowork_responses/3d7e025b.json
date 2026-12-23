@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "request_id": "3d7e025b",
+  "project_folder": "AS - Built Dwgs - Windmills of Your Mind",
+  "sld_key": "DWG-El-001_Single Line Diagram_Windimills_ T3 - 33.48kWp",
+  "timestamp": "2026-12-23T12:54:00Z",
+  "extracted_values": {
+    "per_inverter_data": {
+      "1": {
+        "ac_cable": {"sqmm": 50, "length_m": 110, "runs": 1, "cores": 4, "type": "al", "xlpe": true, "armoured": true},
+        "acdb_mcb_a": 63,
+        "acdb_mcb_poles": 4,
+        "kwp": 27.6,
+        "strings": 2,
+        "modules": 27,
+        "dc_cable": {"length_m": 88}
+      }
+    },
+    "dc_system": {"dc_isolator_a": 63, "dc_isolator_poles": 4, "dcdb_spd_voltage": "1000V DC"},
+    "acdb": {"spd_vac": "280V"},
+    "solar_meter": {"ct_ratio": "125/5", "mcb_a": 6},
+    "sanctioned_load_kw": 50
+  }
+}
