@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "request_id": "202ae1e8",
+  "project_folder": "AS - Built Dwgs - Windmills of Your Mind",
+  "sld_key": "DWG-El-001_Single Line Diagram_Windimills_ T4 - 40.3kWp",
+  "timestamp": "2026-12-23T12:58:26Z",
+  "extracted_values": {
+    "per_inverter_data": {
+      "1": {
+        "ac_cable": {
+          "sqmm": 10,
+          "length_m": 5,
+          "runs": 1,
+          "cores": 6,
+          "type": "cu",
+          "xlpe": false,
+          "armoured": false
+        },
+        "acdb_mcb_a": 63,
+        "acdb_mcb_poles": 4,
+        "kwp": 33.3,
+        "strings": 2,
+        "dc_cable": {
+          "length_m": 88
+        }
+      }
+    },
+    "solar_meter": {
+      "ct_ratio": "50/5"
+    },
+    "sanctioned_load_kw": 50
+  }
+}
