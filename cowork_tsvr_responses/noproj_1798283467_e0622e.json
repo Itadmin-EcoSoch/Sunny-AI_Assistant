@@ -1,0 +1,19 @@
+{
+  "request_id": "noproj_1798283467_e0622e",
+  "project_folder": "LAKSHMIDEVI. C w o DR.DEVARAJU Project Id 28GQ9828",
+  "timestamp": "2026-12-26T11:12:08Z",
+  "verdicts": [
+    {
+      "question_id": "synthetic_cable_routing_continuity",
+      "section": "synthetic",
+      "q_no": 0,
+      "question": "Is the cable routing in the site photos continuous and consistent across the documented run — from rooftop panels to DCDB to inverter to ACDB to solar meter to main panel — with no orphan ends, no unexplained mid-run size changes, and visible conduit / cable-tie / clipping where the run is exposed?",
+      "designer_answer": "(synthetic whole-document check)",
+      "designer_notes": "No designer answer for this target — the vision routine verifies it by tracing cables across photos with 'Cable Routing', 'Equipment Location', 'Meter Box' and similar captions on pages 4+.",
+      "photo_observation": "Pre-installation survey: no solar cable, conduit or clipping is installed; routes are coloured arrows drawn on photos (pink AC, green DC earth, yellow LA earth, blue AC earth). Page 12: arrows run from above the staircase room to the terrace parapet, ending beside an existing dish antenna, then over the parapet edge into the side shaft. Page 13: the same three lines drop down the external wall into the side passage; the pink AC line turns into the outlined 'Solar accessories box', leaves it, rises beside the meter panel, crosses over the top and drops into the empty upper-left compartment marked for the solar meter. The customer meter compartment is directly below it. Page 14: the green, yellow and blue lines each end at their own earth pit marker in the 600mm passage. Page 10: the layout legend lists AC cable and earth strips, but no such lines are drawn on the plan. The system is Enphase with 10 IQ8P microinverters (page 2), so no separate DCDB or string inverter is expected.",
+      "verdict": "MANUAL_CHECK",
+      "confidence": "low",
+      "rationale": "The proposed route can be followed from roof to parapet to side wall to accessories box to solar meter compartment, with nothing clearly contradictory, so this is not a FAIL. It cannot be a PASS because the photos show only planned arrows: actual continuity, cable sizes and conduit/clipping cannot be verified, and no cable or conduit size is stated. Reviewer to confirm: (1) the solar meter to customer main meter link, which is not drawn although the compartments are adjacent; (2) the connection from the array/microinverters to the start of the AC line on page 12; (3) conduit size and fixing for the long exposed vertical drop; (4) whether the dish antenna at the parapet drop point needs to be moved."
+    }
+  ]
+}
